@@ -1,0 +1,114 @@
+* {
+    margin: 5px; 
+    padding: 5px;
+    font-family: "Habibi", serif;    
+}
+
+header {
+    background-color: blue;
+}
+
+.nav ul {
+list-style: none;
+display: flex;
+gap: 20px;
+}
+
+.nav a {
+color: #ebe7e7;
+text-decoration: none;
+}
+
+footer {
+    background-color: lightgray;
+}
+
+h1{
+    text-align: center;
+}
+
+.img {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+#titulo {
+    color: lightblue
+}
+
+main{
+    background: linear-gradient(to right, rgb(199, 156, 156), rgb(189, 215, 215))
+}
+
+#definicion {
+    font-size: 20px;
+}
+
+#ejemplos-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto auto;    
+}
+
+#ejemplos-titulo {
+    grid-column: 1 / 3;
+    grid-row: 1/ 2;
+    text-align: center;
+}
+
+#ejemplos-palabra {
+    grid-column: 1 / 2;
+    grid-row: 2 / 3;
+}
+
+#ejemplos-frase {
+    grid-column: 2 / 3;
+    grid-row: 2 / 3;
+}
+
+#directores{
+    display: flex;
+    justify-content: space-evenly;
+    gap: 20px;
+}
+
+#directores article{
+    transition: all 0.2s ease;
+}
+
+#directores article:hover{
+    transform: translateY(5px);
+}
+
+.resenas{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;    
+}
+
+.card, .carrito {
+    border: 1px solid black;
+    padding: 5px;
+    border-radius: 5px;
+    box-shadow: 0px 15px 20px -5px rgba(0, 0, 0, 0.3);
+    background: linear-gradient(to left, rgb(56, 51, 69), rgb(157, 154, 154));
+}
+
+#formulario > * {
+    text-align: center;
+}
+
+.tienda-container {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 40px;
+    align-items: start;
+}
+
+.producto-item, .carrito-item, #nosotros, #tienda, .nav {
+    border: 1px solid black;
+    padding: 5px;
+    border-radius: 5px;
+    box-shadow: 0px 15px 20px -5px rgba(0, 0, 0, 0.3);
+}
